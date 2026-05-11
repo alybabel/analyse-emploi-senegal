@@ -1,0 +1,41 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/venv/ 
+
+# Environnement
+.env
+.venv
+env/
+venv/
+
+# Data (important: ne pas versionner les données brutes)
+data/raw/*.json
+data/raw/*.csv
+data/raw/*.xlsx
+data/processed/*.json
+data/cleaned/*.csv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Notebooks (optionnel, selon préférence)
+.ipynb_checkpoints/
+
+# Logs
+*.log
+EOF
